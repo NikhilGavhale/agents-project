@@ -1,0 +1,4 @@
+streamlit>=1.30.0
+ollama>=0.6.3
+openai>=1.68.0
+pypdf>=4.0.0
